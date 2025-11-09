@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+    <style>
+        body { font-family: Arial; background: #f9f9ff; text-align: center; padding-top: 40px; }
+        .form-box { background: white; padding: 30px; border-radius: 10px; width: 400px; margin: auto; box-shadow: 0 0 10px rgba(0,0,0,0.2); }
+        input, button { padding: 10px; margin: 8px; width: 250px; border-radius: 5px; }
+        button { background: #28a745; color: white; border: none; cursor: pointer; }
+        button:hover { background: #1e7e34; }
+    </style>
+</head>
+<body>
+    <div class="form-box">
+        <h2>📝 Book Appointment</h2>
+        <form action="/book_appointment" method="post">
+            <input type="text" name="name" placeholder="Full Name" required><br>
+            <input type="number" name="age" placeholder="Age" required><br>
+            <input type="text" name="phone" placeholder="Phone Number" required><br>
+            <input type="text" name="disease" placeholder="Disease" required><br>
+            <input type="text" name="hospital" placeholder="Preferred Hospital" required><br>
+            <button type="submit">Book Now</button>
+        </form>
+    </div>
+</body>
+</html>

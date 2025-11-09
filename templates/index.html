@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Health Diagnosis</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #2e81bc, #ffffff, #2e81bc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            background: linear-gradient(135deg, #f3f6f3, #efefea, #e3eae3);
+            padding: 40px 35px;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            width: 380px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: #004aad;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px 14px;
+            margin: 10px 0;
+            border: 1px solid #b0c4de;
+            border-radius: 8px;
+            outline: none;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        input:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 6px rgba(0, 123, 255, 0.4);
+        }
+
+        button {
+            background: linear-gradient(135deg, #007bff, #004aad);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 12px 20px;
+            width: 95%;
+            margin-top: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background: linear-gradient(135deg, #0056b3, #003f88);
+            transform: scale(1.05);
+        }
+
+        .icon {
+            font-size: 45px;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+            color: #666;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                width: 85%;
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">🩺</div>
+        <h2>Savitha Health Diagnosis App</h2>
+        <form action="/predict" method="post">
+            <input type="text" name="symptoms" placeholder="Enter your symptoms (e.g., fever, cough)" required><br>
+            <input type="text" name="location" placeholder="Enter your city" required><br>
+            <button type="submit">🔍 Predict Disease</button>
+        </form>
+        <footer>Stay Healthy ❤️ | Smart Diagnosis System</footer>
+    </div>
+</body>
+</html>
